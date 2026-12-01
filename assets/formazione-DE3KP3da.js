@@ -1,0 +1,1 @@
+import{c as r,j as o,r as t}from"./via-Cflg9A9b.js";import{P as e}from"./ProdottoPage-De0kfy4E.js";import"./prodotti-DSLlwLZ9.js";import"./arrow-left-XC0n4Zrf.js";r(document.getElementById("root")).render(o.jsx(t.StrictMode,{children:o.jsx(e,{id:"formazione"})}));

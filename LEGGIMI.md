@@ -14,6 +14,7 @@ dei corpus e i documenti di lavoro stanno altrove.
 | `/` | la home, con l'ultimo pezzo uscito e i servizi |
 | `/chi-siamo/` | il metodo, e cosa non facciamo |
 | `/analisi/` | l'archivio di tutti i pezzi |
+| `/proverbi/` | proverbi italiani, 21.116 proverbi dal 1591 a Wikiquote 2026, con il PDF completo |
 | `/nucleare/` | nucleare civile, 138.474 commenti in dieci anni |
 | `/grillo/` | Grillo a Pulp Podcast, 5.207 commenti contati |
 | `/spin-time/` | Spin Time, 6.114 commenti letti a mano |

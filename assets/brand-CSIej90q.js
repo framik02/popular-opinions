@@ -1,0 +1,1 @@
+import{c as t,j as r,r as o}from"./via-Cflg9A9b.js";import{P as e}from"./ProdottoPage-De0kfy4E.js";import"./prodotti-DSLlwLZ9.js";import"./arrow-left-XC0n4Zrf.js";t(document.getElementById("root")).render(r.jsx(o.StrictMode,{children:r.jsx(e,{id:"brand"})}));
